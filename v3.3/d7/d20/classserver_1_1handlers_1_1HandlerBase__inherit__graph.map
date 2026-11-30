@@ -1,0 +1,46 @@
+<map id="server::handlers::HandlerBase" name="server::handlers::HandlerBase">
+<area shape="rect" id="Node000001" title="Base class for the request handlers." alt="" coords="523,397,720,424"/>
+<area shape="rect" id="Node000004" href="$d6/d36/classserver_1_1handlers_1_1HttpHandlerBase.html" title="Base class for all the Userver HTTP Handlers." alt="" coords="768,397,991,424"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="736,408,770,410,765,411,737,413"/>
+<area shape="rect" id="Node000002" href="$d7/db4/classcomponents_1_1ComponentBase.html" title="Base class for all application components, it depends on components::Logger and components::Tracer." alt="" coords="278,397,475,424"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="490,408,525,410,520,412,491,413"/>
+<area shape="rect" id="Node000003" href="$d2/d86/classcomponents_1_1RawComponentBase.html" title="The base class for all components. Don&#39;t use it for application components, use ComponentBase instead..." alt="" coords="5,397,230,424"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="244,408,279,409,275,412,246,413"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="1082,5,1243,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="883,380,896,314,924,225,944,178,969,132,1000,90,1037,54,1063,39,1095,31,1091,34,1065,44,1040,58,1004,94,974,135,949,180,929,227,902,315,887,383"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="881,380,893,309,920,213,940,163,966,114,998,69,1037,30,1058,17,1083,11,1079,13,1060,22,1040,34,1002,72,971,116,945,165,925,215,898,310,886,383"/>
+<area shape="rect" id="Node000006" href="$d1/d48/classserver_1_1handlers_1_1DnsClientControl.html" title="Handlers that controls the DNS client." alt="" coords="1072,56,1252,99"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="886,381,903,324,933,250,953,211,977,174,1005,139,1037,109,1074,91,1070,94,1040,113,1009,143,981,177,957,214,937,252,908,326,890,384"/>
+<area shape="rect" id="Node000007" href="$dd/dea/classserver_1_1handlers_1_1DynamicDebugLog.html" title="Handler for forcing specific lines logging. Feature also known as dynamic debug logging." alt="" coords="1075,123,1250,165"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="890,381,910,337,942,281,985,224,1010,198,1037,175,1077,158,1072,160,1040,180,1013,202,989,227,947,284,915,339,894,385"/>
+<area shape="rect" id="Node000008" href="$d8/dfe/classserver_1_1handlers_1_1HttpHandlerFlatbufBase.html" title="Convenient base for handlers that accept requests with body in Flatbuffer format and respond with bod..." alt="" coords="1039,189,1286,232"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="897,382,953,312,993,274,1037,242,1065,231,1060,234,1040,246,996,278,957,316,900,387"/>
+<area shape="rect" id="Node000009" href="$da/dbe/classserver_1_1handlers_1_1HttpHandlerJsonBase.html" title="Convenient base for handlers that accept requests with body in JSON format and respond with body in J..." alt="" coords="1066,256,1258,299"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="910,385,967,346,1038,308,1072,298,1067,300,1040,313,970,351,912,390"/>
+<area shape="rect" id="Node000013" href="$dd/d88/classserver_1_1handlers_1_1HttpHandlerStatic.html" title="Handler that returns HTTP 200 if file exist and returns file data with mapped content/type." alt="" coords="1066,323,1258,365"/>
+<area shape="poly" id="edge13_Node000004_Node000013" title=" " alt="" coords="953,391,1071,365,1066,367,955,396"/>
+<area shape="rect" id="Node000014" href="$de/d97/classserver_1_1handlers_1_1ImplicitOptions.html" title="A &quot;magical&quot; handler that will respond to OPTIONS HTTP method for any other handler that cannot handle..." alt="" coords="1080,389,1244,432"/>
+<area shape="poly" id="edge14_Node000004_Node000014" title=" " alt="" coords="1006,408,1082,410,1077,411,1007,413"/>
+<area shape="rect" id="Node000015" href="$d2/d34/classserver_1_1handlers_1_1Jemalloc.html" title="Handler that controls the jemalloc allocator." alt="" coords="1075,456,1250,483"/>
+<area shape="poly" id="edge15_Node000004_Node000015" title=" " alt="" coords="961,425,1039,441,1096,455,1091,456,1038,447,961,430"/>
+<area shape="rect" id="Node000016" href="$da/da0/classserver_1_1handlers_1_1LogLevel.html" title="Handler that controls logging levels of all the loggers." alt="" coords="1075,507,1250,533"/>
+<area shape="poly" id="edge16_Node000004_Node000016" title=" " alt="" coords="915,430,973,462,1040,492,1081,506,1075,506,1038,497,970,467,914,435"/>
+<area shape="rect" id="Node000017" href="$dc/dde/classserver_1_1handlers_1_1OnLogRotate.html" title="Handler that controls logging levels of all the loggers." alt="" coords="1063,557,1262,584"/>
+<area shape="poly" id="edge17_Node000004_Node000017" title=" " alt="" coords="903,433,962,490,999,519,1040,543,1071,557,1066,557,1038,548,996,523,959,494,902,438"/>
+<area shape="rect" id="Node000018" href="$de/d5e/classserver_1_1handlers_1_1PingBase.html" title="Base class for handlers that returns HTTP 200 if the service is OK and able to process requests." alt="" coords="1073,608,1252,635"/>
+<area shape="poly" id="edge18_Node000004_Node000018" title=" " alt="" coords="897,435,921,472,953,516,993,558,1040,594,1075,611,1070,610,1037,598,990,562,949,519,917,475,895,440"/>
+<area shape="rect" id="Node000020" href="$dc/d53/classserver_1_1handlers_1_1Restart.html" title="Handler that stops the service. It is expected that an external system (e.g. systemd or supervisord) ..." alt="" coords="1080,659,1245,685"/>
+<area shape="poly" id="edge20_Node000004_Node000020" title=" " alt="" coords="892,436,914,484,946,541,988,597,1013,623,1040,644,1082,665,1076,664,1037,649,1009,627,984,601,941,543,909,486,890,441"/>
+<area shape="rect" id="Node000021" href="$dc/d10/classserver_1_1handlers_1_1ServerMonitor.html" title="Handler that returns statistics data." alt="" coords="1082,709,1242,752"/>
+<area shape="poly" id="edge21_Node000004_Node000021" title=" " alt="" coords="890,437,909,493,939,563,983,634,1010,667,1040,695,1060,708,1084,719,1079,719,1058,712,1037,699,1006,671,978,638,935,565,904,495,887,441"/>
+<area shape="rect" id="Node000022" href="$d7/d75/classserver_1_1handlers_1_1WebsocketHandlerBase.html" title="Base class for WebSocket handler." alt="" coords="1069,776,1256,819"/>
+<area shape="poly" id="edge22_Node000004_Node000022" title=" " alt="" coords="887,437,902,505,930,593,950,639,975,684,1005,726,1040,762,1071,782,1066,781,1037,766,1001,729,971,687,945,641,925,594,897,506,884,441"/>
+<area shape="rect" id="Node000010" href="$d2/d3b/classserver_1_1handlers_1_1DumpCoroutines.html" title="Handler that returns detailed alive coroutines information." alt="" coords="1334,205,1554,232"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="1273,252,1379,232,1374,233,1274,257"/>
+<area shape="rect" id="Node000011" href="$d8/d67/classserver_1_1handlers_1_1InspectRequests.html" title="Handler that returns information about all in&#45;flight requests." alt="" coords="1362,256,1527,299"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="1273,275,1364,277,1358,278,1274,280"/>
+<area shape="rect" id="Node000012" href="$d5/ded/classserver_1_1handlers_1_1TestsControl.html" title="Handler that allows you to control the behavior of server from tests, and functional tests with tests..." alt="" coords="1346,323,1542,349"/>
+<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="1274,298,1379,322,1374,322,1274,303"/>
+<area shape="rect" id="Node000019" href="$d7/d6d/classserver_1_1handlers_1_1Ping.html" title="Ping handler implementation with warmup." alt="" coords="1370,608,1518,635"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="1267,619,1372,621,1367,622,1267,624"/>
+</map>

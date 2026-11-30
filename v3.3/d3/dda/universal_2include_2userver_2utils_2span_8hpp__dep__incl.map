@@ -1,0 +1,96 @@
+<map id="userver/utils/span.hpp" name="userver/utils/span.hpp">
+<area shape="rect" id="Node000001" title="A polyfill for std::span with some of the newer features enabled." alt="" coords="1636,5,1785,32"/>
+<area shape="rect" id="Node000002" href="$d3/d1a/core_2include_2userver_2clients_2http_2middlewares_2base_8hpp.html" title="Base class for HTTP Client middlewares." alt="" coords="484,80,640,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1618,25,1244,48,757,83,641,94,639,89,757,77,1244,43,1623,24"/>
+<area shape="rect" id="Node000012" href="$d1/df2/random_8hpp.html" title="Cryptographically&#45;secure randomness." alt="" coords="769,88,945,115"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1617,25,1325,45,1142,61,959,83,915,90,914,85,958,77,1142,56,1325,39,1622,23"/>
+<area shape="rect" id="Node000013" href="$d2/d1c/wait__any_8hpp.html" title="Provides engine::WaitAny, engine::WaitAnyFor, engine::WaitAnyUntil, engine::WaitAnyContext and engine..." alt="" coords="970,80,1104,123"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1617,26,1391,46,1253,62,1116,83,1105,85,1104,80,1115,77,1252,57,1390,41,1622,24"/>
+<area shape="rect" id="Node000017" href="$dc/d30/headers_8hpp.html" title="Kafka message header views and readers." alt="" coords="1560,88,1735,115"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="1693,43,1659,90,1655,86,1689,46"/>
+<area shape="rect" id="Node000018" href="$db/d4a/kafka_2include_2userver_2kafka_2message_8hpp.html" title="Wrapper for polled message data access." alt="" coords="1351,195,1533,221"/>
+<area shape="poly" id="edge24_Node000001_Node000018" title=" " alt="" coords="1643,36,1594,57,1549,82,1517,110,1489,141,1451,196,1448,192,1485,138,1513,106,1546,78,1592,52,1638,38"/>
+<area shape="rect" id="Node000023" href="$dc/d7e/kafka__fixture_8hpp_source.html" title=" " alt="" coords="1728,301,1861,344"/>
+<area shape="poly" id="edge27_Node000001_Node000023" title=" " alt="" coords="1728,43,1750,79,1772,123,1786,170,1796,242,1797,303,1793,299,1790,242,1781,171,1767,125,1745,81,1726,47"/>
+<area shape="rect" id="Node000024" href="$d9/d5a/rebalance__types_8hpp.html" title="Kafka consumer rebalance callback types." alt="" coords="1317,80,1477,123"/>
+<area shape="poly" id="edge25_Node000001_Node000024" title=" " alt="" coords="1644,37,1478,82,1477,77,1649,36"/>
+<area shape="rect" id="Node000025" href="$d6/ddc/command__options_8hpp.html" title="Definitions of structures representing options for different commands." alt="" coords="1128,80,1284,123"/>
+<area shape="poly" id="edge28_Node000001_Node000025" title=" " alt="" coords="1617,33,1305,83,1285,86,1284,81,1304,77,1623,31"/>
+<area shape="rect" id="Node000030" href="$d5/d78/protobuf__visit_8hpp.html" title="Utilities for visiting the fields of protobufs." alt="" coords="1836,80,1987,123"/>
+<area shape="poly" id="edge35_Node000001_Node000030" title=" " alt="" coords="1756,36,1862,79,1857,79,1756,41"/>
+<area shape="rect" id="Node000031" href="$dd/d0e/log__capture__fixture_8hpp.html" title="Fixture that allows you to capture and extract log written into the default logger." alt="" coords="2011,80,2180,123"/>
+<area shape="poly" id="edge36_Node000001_Node000031" title=" " alt="" coords="1786,33,2000,77,2013,82,2008,82,1999,83,1786,38"/>
+<area shape="rect" id="Node000033" href="$df/d51/hex_8hpp.html" title="Encoders, decoders and helpers for hexadecimal representations." alt="" coords="2227,80,2375,123"/>
+<area shape="poly" id="edge38_Node000001_Node000033" title=" " alt="" coords="1800,27,1982,48,2192,77,2229,86,2224,86,2191,83,1981,54,1801,32"/>
+<area shape="rect" id="Node000038" href="$d5/d6e/histogram_8hpp.html" title="A histogram with a dynamically&#45;allocated array of buckets." alt="" coords="2412,80,2561,123"/>
+<area shape="poly" id="edge43_Node000001_Node000038" title=" " alt="" coords="1800,22,2065,41,2226,57,2388,77,2414,84,2408,84,2387,83,2226,62,2064,47,1801,27"/>
+<area shape="rect" id="Node000042" href="$d4/d6f/histogram__aggregator_8hpp.html" title="Used to aggregate multiple utils::statistics::Histogram metrics." alt="" coords="2590,80,2764,123"/>
+<area shape="poly" id="edge47_Node000001_Node000042" title=" " alt="" coords="1800,20,2141,37,2356,54,2573,77,2592,82,2586,82,2572,83,2356,59,2141,42,1801,25"/>
+<area shape="rect" id="Node000043" href="$dd/d42/connection_8hpp.html" title="Main class for Websocket connection." alt="" coords="2790,88,3014,115"/>
+<area shape="poly" id="edge49_Node000001_Node000043" title=" " alt="" coords="1800,19,2222,36,2497,53,2776,77,2833,87,2828,87,2775,83,2497,58,2222,41,1800,25"/>
+<area shape="rect" id="Node000003" href="$d5/dd2/client__with__middlewares_8hpp.html" title="HTTP client that returns an HTTP request builder from CreateRequest() with applied middlewares." alt="" coords="74,187,266,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="469,129,249,188,247,184,472,125"/>
+<area shape="rect" id="Node000006" href="$da/d32/core_2include_2userver_2clients_2http_2middlewares_2component_8hpp.html" title="Base component for HTTP client middleware plugins." alt="" coords="374,187,566,229"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="536,132,490,188,486,184,532,136"/>
+<area shape="rect" id="Node000010" href="$da/d04/manager_8hpp.html" title="Base class for propagating trace context information in headers." alt="" coords="607,195,792,221"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="602,130,685,194,680,194,601,135"/>
+<area shape="rect" id="Node000004" href="$d7/d98/core_2include_2userver_2clients_2http_2component_8hpp.html" title="Component exposing the configured clients::http::Client." alt="" coords="5,301,138,344"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="141,244,92,302,87,299,143,239"/>
+<area shape="rect" id="Node000005" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="7,400,136,459"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="72,357,74,400,69,399,71,362"/>
+<area shape="rect" id="Node000007" href="$de/dd8/core_2include_2userver_2clients_2http_2middlewares_2headers__propagator_2component_8hpp.html" title=" " alt="" coords="575,293,757,352"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="519,235,619,292,613,293,519,240"/>
+<area shape="rect" id="Node000008" href="$d2/d8f/core_2include_2userver_2clients_2http_2middlewares_2retry__budget_2component_8hpp.html" title=" " alt="" coords="162,293,336,352"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="414,238,307,295,304,290,418,235"/>
+<area shape="rect" id="Node000009" href="$df/d42/core_2include_2userver_2clients_2http_2middlewares_2yandex__tracing_2component_8hpp.html" title=" " alt="" coords="360,293,551,352"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="467,243,462,294,457,292,464,247"/>
+<area shape="rect" id="Node000011" href="$d6/dbd/manager__component_8hpp.html" title="TracingManager base and default components." alt="" coords="782,301,943,344"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="730,228,835,301,830,301,729,233"/>
+<area shape="rect" id="Node000014" href="$df/d6e/collect__in__parallel_8hpp.html" title="Collect results from lazily started operations with bounded concurrency." alt="" coords="846,187,999,229"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1005,132,946,188,943,184,1001,135"/>
+<area shape="rect" id="Node000015" href="$d7/daa/core_2include_2userver_2utils_2hedged__request_8hpp.html" title="Classes and functions for performing hedged requests." alt="" coords="966,301,1105,344"/>
+<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="1038,136,1038,303,1033,300,1035,140"/>
+<area shape="rect" id="Node000016" href="$df/d70/redis_2include_2userver_2storages_2redis_2hedged__request_8hpp.html" title="Classes and functions for performing hedged requests." alt="" coords="960,408,1111,451"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="1037,358,1038,409,1033,406,1034,361"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="1612,121,1468,197,1466,192,1607,123"/>
+<area shape="rect" id="Node000021" href="$df/dd7/producer_8hpp.html" title="Apache Kafka Producer Client." alt="" coords="1557,195,1735,221"/>
+<area shape="poly" id="edge20_Node000017_Node000021" title=" " alt="" coords="1649,128,1648,196,1644,193,1645,132"/>
+<area shape="poly" id="edge23_Node000017_Node000023" title=" " alt="" coords="1689,120,1722,141,1750,169,1769,202,1782,238,1794,302,1790,299,1777,240,1764,205,1745,172,1718,145,1688,125"/>
+<area shape="rect" id="Node000019" href="$de/d7b/consumer__scope_8hpp.html" title="RAII class that used as interface for Apache Kafka Consumer interaction and proper lifetime managemen..." alt="" coords="1336,301,1498,344"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="1438,235,1423,303,1420,299,1434,238"/>
+<area shape="rect" id="Node000020" href="$d6/d08/consumer__component_8hpp.html" title="Apache Kafka Consumer client component." alt="" coords="1336,408,1498,451"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="1419,358,1419,409,1415,406,1415,361"/>
+<area shape="rect" id="Node000022" href="$d1/dd1/producer__component_8hpp.html" title="Apache Kafka Producer client component." alt="" coords="1549,301,1703,344"/>
+<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="1643,235,1632,303,1628,299,1639,238"/>
+<area shape="poly" id="edge22_Node000021_Node000023" title=" " alt="" coords="1675,228,1770,301,1765,300,1674,233"/>
+<area shape="poly" id="edge26_Node000024_Node000019" title=" " alt="" coords="1364,133,1352,153,1342,172,1333,208,1335,225,1342,244,1362,275,1389,302,1384,300,1358,278,1337,247,1330,226,1328,208,1337,170,1347,150,1360,136"/>
+<area shape="rect" id="Node000026" href="$dd/dc2/redis_2include_2userver_2storages_2redis_2client_8hpp.html" title="Valkey or Redis client." alt="" coords="1128,301,1279,344"/>
+<area shape="poly" id="edge29_Node000025_Node000026" title=" " alt="" coords="1153,130,1133,151,1118,172,1110,191,1107,208,1110,224,1118,244,1140,275,1170,302,1165,300,1136,279,1113,247,1105,226,1102,208,1105,190,1113,169,1129,147,1149,133"/>
+<area shape="rect" id="Node000029" href="$db/d36/redis_2include_2userver_2storages_2redis_2transaction_8hpp.html" title="Atomic sequence of Redis commands (https://redis.io/topics/transactions), that is usually retrieved f..." alt="" coords="1127,187,1277,229"/>
+<area shape="poly" id="edge33_Node000025_Node000029" title=" " alt="" coords="1206,136,1205,188,1201,185,1203,140"/>
+<area shape="poly" id="edge30_Node000026_Node000016" title=" " alt="" coords="1160,352,1070,410,1068,405,1155,353"/>
+<area shape="rect" id="Node000027" href="$da/dbe/redis__local_8hpp.html" title="Valkey or Redis local class." alt="" coords="1135,408,1285,451"/>
+<area shape="poly" id="edge31_Node000026_Node000027" title=" " alt="" coords="1208,357,1211,409,1207,406,1204,362"/>
+<area shape="rect" id="Node000028" href="$d0/dd7/redis__fixture_8hpp.html" title="Valkey or Redis fixture." alt="" coords="1133,507,1287,549"/>
+<area shape="poly" id="edge32_Node000027_Node000028" title=" " alt="" coords="1212,464,1212,508,1208,505,1208,468"/>
+<area shape="poly" id="edge34_Node000029_Node000026" title=" " alt="" coords="1204,243,1205,302,1201,299,1201,247"/>
+<area shape="rect" id="Node000032" href="$df/dc2/struct__to__json__test_8cpp_source.html" title=" " alt="" coords="1861,179,2055,237"/>
+<area shape="poly" id="edge37_Node000031_Node000032" title=" " alt="" coords="2059,131,1997,181,1995,176,2054,133"/>
+<area shape="rect" id="Node000034" href="$d2/d05/bytes__from__json__test_8cpp_source.html" title=" " alt="" coords="2080,171,2231,245"/>
+<area shape="poly" id="edge39_Node000033_Node000034" title=" " alt="" coords="2263,131,2208,173,2205,168,2258,133"/>
+<area shape="rect" id="Node000035" href="$d4/dc9/bytes__to__json__test_8cpp_source.html" title=" " alt="" coords="2255,171,2392,245"/>
+<area shape="poly" id="edge40_Node000033_Node000035" title=" " alt="" coords="2310,136,2318,172,2313,169,2307,140"/>
+<area shape="rect" id="Node000036" href="$dc/db8/universal_2include_2userver_2utils_2macaddr_8hpp.html" title="MAC address types." alt="" coords="2416,195,2586,221"/>
+<area shape="poly" id="edge41_Node000033_Node000036" title=" " alt="" coords="2354,128,2479,194,2474,194,2353,133"/>
+<area shape="rect" id="Node000037" href="$d3/d98/postgresql_2include_2userver_2storages_2postgres_2io_2macaddr_8hpp.html" title="utils::Macaddr and utils::Macaddr8 I/O support" alt="" coords="2415,301,2587,344"/>
+<area shape="poly" id="edge42_Node000036_Node000037" title=" " alt="" coords="2503,235,2503,303,2499,299,2499,238"/>
+<area shape="rect" id="Node000039" href="$d3/d90/sqlite_2include_2userver_2storages_2sqlite_2infra_2statistics_2statistics_8hpp.html" title="SQLite pool statistics structs and metric dump helpers." alt="" coords="2610,187,2800,229"/>
+<area shape="poly" id="edge44_Node000038_Node000039" title=" " alt="" coords="2543,127,2664,186,2659,186,2543,132"/>
+<area shape="rect" id="Node000040" href="$dd/d55/sqlite_2include_2userver_2storages_2sqlite_2infra_2pool_8hpp.html" title="SQLite connection pool." alt="" coords="2804,301,2958,344"/>
+<area shape="poly" id="edge45_Node000039_Node000040" title=" " alt="" coords="2750,235,2851,301,2846,300,2749,240"/>
+<area shape="rect" id="Node000041" href="$d4/dbd/statistics__counter_8hpp.html" title="RAII helpers to account SQLite pool query and transaction statistics." alt="" coords="2616,293,2780,352"/>
+<area shape="poly" id="edge46_Node000039_Node000041" title=" " alt="" coords="2705,243,2702,295,2698,291,2701,247"/>
+<area shape="poly" id="edge48_Node000042_Node000039" title=" " alt="" coords="2688,135,2702,188,2697,185,2685,140"/>
+<area shape="rect" id="Node000044" href="$d4/d64/websocket__handler_8hpp.html" title="Base class for WebSocket handler." alt="" coords="2824,187,2986,229"/>
+<area shape="poly" id="edge50_Node000043_Node000044" title=" " alt="" coords="2905,128,2906,188,2902,184,2901,132"/>
+</map>
